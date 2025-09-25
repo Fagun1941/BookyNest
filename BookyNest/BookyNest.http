@@ -1,0 +1,6 @@
+@BookyNest_HostAddress = http://localhost:5128
+
+GET {{BookyNest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
